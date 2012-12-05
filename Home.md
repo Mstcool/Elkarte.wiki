@@ -1,1 +1,2 @@
-Welcome to the SMF21se wiki!
+Welcome to Dialogo wiki!
+
