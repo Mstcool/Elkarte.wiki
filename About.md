@@ -1,5 +1,7 @@
-# What is ElkArte?
+## What is ElkArte?
 
-# What's the history?
+## What's the history?
 
-# Where to?
+## Where to?
+
+## How to help
