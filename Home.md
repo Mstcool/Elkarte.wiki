@@ -1,2 +1,2 @@
-Welcome to Dialogo wiki!
+Welcome to ElkArte wiki!
 
