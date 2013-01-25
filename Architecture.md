@@ -1,14 +1,4 @@
 # Architecture
-### Execution flow
-Execution flow is mainly this:
-
- index.php -> Dispatcher.class -> forwards to the right action handler: a controller-function/method.
-
- -> the action handler may be a menu-based handler or directly an action handler
-
- -> the menus will forward to the appropriate controller-function/method according to selection.
-
- -> the controller function/method uses helpers (i.e. list_xxx()), .subs utilities, and passes control to the template.
 
 ### Roles
 
@@ -24,3 +14,34 @@ Execution flow is mainly this:
 * Templates
  * use $context, the contextual data, to fill and present the output.
  * should not contain or do almost anything else. (i.e. no queries, no superglobals, only a few globals)
+
+### Execution flow
+Execution flow is mainly this:
+
+ index.php -> Dispatcher.class -> forwards to the right action handler: a controller-function/method.
+
+ -> the action handler may be a menu-based handler or directly an action handler
+
+ -> the menus will forward to the appropriate controller-function/method according to selection.
+
+ -> the controller function/method uses helpers (i.e. list_xxx()), .subs utilities, and passes control to the template.
+
+### Naming patterns
+(examples)
+
+/controllers/MergeTopics.controller.php
+ * handles action=mergetopics
+ * functions correspond to subactions, i.e.: action_mergeDone() corresponds to action=mergetopics;sa=done
+ * OOP route -> this would become action_done()
+/templates/SplitTopics.template.php (this will become MergeTopics.template.php)
+ * template_merge_done()
+
+/subs/Topic.subs.php
+ * database work, low-level functions, utilities, related to Topics.
+ * (optional) camelCasedFunctionNames()
+
+/subs/XmlArray.class
+ * class Xml_Array
+
+/admin/ManageAttachments.php
+ * functions correspond to subactions, i.e. action_browse() for ?action=admin;area=manageattachments;sa=browse
