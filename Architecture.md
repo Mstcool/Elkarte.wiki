@@ -6,6 +6,9 @@
  * sources/controllers and sources/admin (for admin area)
  * they contain the action handlers, the functions/methods with naming pattern: action_xxx()
  * makes permission checks, data sanitization and validation, processing, initializes contextual data and templates
+ * should not make queries
+ * should not send in $context data for use of other functions than templates
+ * should use helper functions for specialized (sub)tasks
 * Utilities, helpers, database work
  * sources/subs, mainly. Also list_xxx() functions, helpers in controller files, classes in /subs.
  * should be the only level which contains queries.
