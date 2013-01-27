@@ -4,9 +4,9 @@
 ##Naming Convention
 * Naming class names should be Camel_Case format.
 * Private functions and variables should start with a '_' i.e. private _foo_bar()
-* Function names and variables may use either delimiter_separated_words or caseSeperated words
+* Function names and variables may use either delimiter_separated_words or caseSeparated words
 * The name of the variable or function should describe what it is or does. i.e. $message_settings not $mset
-* The name of the variable or function should signify what the object is being used for, not where it is to be used, $action_save
+* The name of the function or method should signify what the object is being used for, not where it is to be used, $action_save
 
 ## General
 * Use the Allman indentation style.
@@ -17,7 +17,7 @@
 * Each statement should be on its own line.
 * One space after control structures such as if () elseif () for () while () require () include () etc.
 * One space after language constructs such as echo, list, etc.
-* Comma seperated argument lists must have a space after the comma.
+* Comma separated argument lists must have a space after the comma.
 * When declaring a function, the function name should have a space after it. i.e. function foobar($var1, $var2 = '').
 * One space before and after the ‘.’ when concatenating.
 * Use ',' concatenation for language constucts i.e. echo 'foo ', $txt['bar'], ' is great'
