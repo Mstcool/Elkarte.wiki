@@ -8,7 +8,7 @@
 * The name of the variable or function should describe what it is or does. i.e. $message_settings not $mset
 * The name of the function or method should signify what the object is being used for, not where it is to be used, $action_save
 
-## General
+##General
 * Use the Allman indentation style.
 * Use tabs to indent code, not spaces.
 * No need for brackets with one line of code after a control structure.
@@ -18,20 +18,20 @@
 * One space after control structures such as if () elseif () for () while () require () include () etc.
 * One space after language constructs such as echo, list, etc.
 * Comma separated argument lists must have a space after the comma.
-* When declaring a function, the function name should have a space after it. i.e. function foobar($var1, $var2 = '').
-* One space before and after the ‘.’ when concatenating.
-* Use ',' concatenation for language constucts i.e. echo 'foo ', $txt['bar'], ' is great'
-* Use strict equality checks (===) instead of == wherever practical.
+* When declaring a function, the function name should not have a space after it. i.e. function foobar($var1, $var2 = '').
+* One space before and after the period ‘.’ when concatenating.
+* Use comma ‘,’ concatenation for language constructs i.e. echo 'foo ', $txt['bar'], ' is great'
+* Use strict equality checks === instead of == wherever practical.
 * You should avoid the use of @ to silence an error.
 * Use single quotes, reserve double quotes for when you want to concatenate a variable or use control characters.
 
-## File Syntax
-* PHP files must start with <?php and **not** have a closing ?>
+##File Syntax
+* PHP files must start with <?php and do **not** have a closing ?>
 * Files must be saved in Unix Style line ending as UTF-8 (w/o byte order mark / ANSI as UTF-8)
 * No whitespace at the end of lines.
 * Empty lines mean that, avoid hidden spaces and indentation tabs in them.
 
-## Functions (and language constructs)
+##Functions (and language constructs)
 * Arguments with default values go at the end of the argument list. i.e. function foobar($var1, $var2 = '')
 * Use isset() instead of in_array()
 * Use include_once() instead of include() and require_once() instead of require().
