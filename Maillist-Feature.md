@@ -1,6 +1,6 @@
 **Maillist System**
 ***
-This feature allows users of your forum to reply to the sites email notifications and have those replies post on the forum. This generates a reply key that is unique to each outbound message / receipent combination to ensure that reply posting is done securely and without risk of spoofing from other peoples accounts.
+This feature allows users of your forum to reply to the sites email notifications and have those replies post on the forum. This generates a reply key that is unique to each outbound message / recipient combination to ensure that reply posting is done securely and without risk of spoofing from other peoples accounts.
 
 [Features]( #post_features )  
 [Safe Guards]( #post_safe )  
@@ -21,9 +21,9 @@ Using **email** your users will be able to:
 *   Subscribe to boards and get the full text of the posts on that board
 *   Get an Improved Daily Digest format
 *   Automatically adds member signatures to outbound messages
-*   Updates the users time online and whos online status when they post by email
-*   Formats messages received (within reason) so they don't look like folded email messages
-*   Attempts to properly quote inbound email messages (also within reason)
+*   Updates the users time online and who's online status when they post by email
+*   Formats messages received so they don't look like folded email messages (within some limitations)
+*   Attempts to properly quote inbound email messages (also within some limitations)
 *   Uses markdown style language for both inbound and outbound messages
 
 Note: The proper formatting of email is a difficult area for a wide variety of reasons. The primary problems are around the vast number of email client programs and how they format, or don't, sent email. Additional complications arise from mixed encodings within the message, caused by cut and paste, as well as improperly configured email routers. Emails, in general, get folded at 78-80 characters, a throw back to when users sat in front of a green terminal that was 80 characters wide. Un-folding that email to its original intended form is problematic, the program does what it can to make it look nice.
@@ -49,17 +49,17 @@ Note: The proper formatting of email is a difficult area for a wide variety of r
 <a name="post_setup"/>
 **Setting up the Feature**
 ***
-After enabling this feature you will need to configure your server to "pipe" email replies to the emailpost.php (for replies to messages) and emailtopic.php for new topics. If your host does not allow for you to do this, see the IMAP section. Piping is the best method as it happens real time, once a message arrives, its processed.
+After enabling this feature you will need to configure your server to "pipe" email replies to the emailpost.php (for replies to messages) and emailtopic.php for new topics. If your host does not allow for you to do this, see the IMAP section. Piping is the best method as it happens in real time, once a message arrives, it's processed.
 
 *   In your cPanel go into Email -> Forwarding and then make the defined Return-Path email address forward to "|/home/path/to/SMF/emailpost.php" without the quotes. Here the path is the path to the emailpost script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
 *   In your cPanel go into Email -> Forwarding and then make the forum's New Topic email addresses forward to "|/home/path/to/SMF/emailtopic.php" without quotes. Here the path is the path to the emailtopic script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
 *   IMPORTANT: emailpost.php and emailtopic.php are PHP scripts that require you to have a PHP binary (cgi/cli). On most nix systems, this binary will be found in /usr/bin/php. If your PHP binary is not in /usr/bin/php, you may need to change the first line of the scripts from #!/usr/bin/php to #!/path/to/your/php/binary
-*   Please note that you may also need to chmod the scripts "emailpost.php" and "emailtopic.php" to ensure it is executable.
+*   Please note that you may also need to chmod the scripts "emailpost.php" and "emailtopic.php" to ensure they are executable.
 
 <a name="post_imap"/>
 **Setting up the Feature w/IMAP**
 ***
-If you are reading this, then your host does not provide a way to pipe an email to a script. The alternative is to instead have the system access an email "inbox" and gather new emails that have arrived since the last check. For this to work your system needs to have php installed with IMAP functionality enabled. If you don't have IMAP and you can't pipe (forward) an email to a script, its time to consider other hosting options if you want this feature on your forum.
+If you are reading this, then your host does not provide a way to pipe an email to a script. The alternative is to have instead the system access an email "inbox" and gather new emails that have arrived since the last check. For this to work your system needs to have php installed with IMAP functionality enabled. If you don't have IMAP and you can't pipe (forward) an email to a script, its time to consider other hosting options if you want this feature on your forum.
 
 Assuming your host does have IMAP enabled (the system will confirm this), and you have an email account that will accept IMAP requests, then you need to enable a cron job on your server to tell it to run the IMAP script on a regular schedule. If your host does not allow that then you can accomplish this with a scheduled task aka (fake-cron). The server side cron is preferred as it happens irrespective of whats occurring on your forum, where as a scheduled task will run on schedule assuming there is some activity on your site.
 
