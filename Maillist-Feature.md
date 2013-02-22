@@ -51,8 +51,8 @@ Note: The proper formatting of email is a difficult area for a wide variety of r
 ***
 After enabling this feature you will need to configure your server to "pipe" email replies to the emailpost.php (for replies to messages) and emailtopic.php for new topics. If your host does not allow for you to do this, see the IMAP section. Piping is the best method as it happens in real time, once a message arrives, it's processed.
 
-*   In your cPanel go into Email -> Forwarding and then make the defined Return-Path email address forward to "|/home/path/to/SMF/emailpost.php" without the quotes. Here the path is the path to the emailpost script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
-*   In your cPanel go into Email -> Forwarding and then make the forum's New Topic email addresses forward to "|/home/path/to/SMF/emailtopic.php" without quotes. Here the path is the path to the emailtopic script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
+*   In your cPanel go into Email -> Forwarding and then make the defined Return-Path email address forward to "|/home/path/to/ElkArte/emailpost.php" without the quotes. Here the path is the path to the emailpost script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
+*   In your cPanel go into Email -> Forwarding and then make the forum's New Topic email addresses forward to "|/home/path/to/ElkArte/emailtopic.php" without quotes. Here the path is the path to the emailtopic script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
 *   IMPORTANT: emailpost.php and emailtopic.php are PHP scripts that require you to have a PHP binary (cgi/cli). On most nix systems, this binary will be found in /usr/bin/php. If your PHP binary is not in /usr/bin/php, you may need to change the first line of the scripts from #!/usr/bin/php to #!/path/to/your/php/binary
 *   Please note that you may also need to chmod the scripts "emailpost.php" and "emailtopic.php" to ensure they are executable.
 
@@ -65,7 +65,7 @@ Assuming your host does have IMAP enabled (the system will confirm this), and yo
 
 To configure IMAP, the system will need three things, the mailbox address, the username and password to access the mailbox. For example if you have a gmail account, you would enter your username and password for the account then enter the following **{imap.gmail.com:993/ssl/novalidate-cert}INBOX** This is the address and port inside of {'s followed by the folder to check for mail.
 
-Next you schedule a job to periodically import messages into the forum. As an example here is a crontab line to load messages every 5 minutes: */5 * * * * /path/to/your/smf/forum/emailimap_cron.php or if you can't set up a cron job, check the Fake-Cron box and a schedule task will be enabled, you can adjust those settings from the scheduled task area.
+Next you schedule a job to periodically import messages into the forum. As an example here is a crontab line to load messages every 5 minutes: */5 * * * * /path/to/your/elkarte/forum/emailimap_cron.php or if you can't set up a cron job, check the Fake-Cron box and a schedule task will be enabled, you can adjust those settings from the scheduled task area.
 
 <a name="post_example"/>
 **Settings Example**
