@@ -2,6 +2,6 @@ On the wiki, we can document areas of the code which are useful to keep at hand 
 
 For the actual code documentation, please generate the phpDoc (or find it on our official site) from the codebase.
 
-About $[[user_info]].
+About $[[user_info|user-info]].
 
 About [[createList]]() function.
