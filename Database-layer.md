@@ -66,3 +66,8 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     // becomes
     Util::htmltrim($params);
 ```
+
+### Notes on internal implementation
+
+The database is initialized by a call to elk_db_initiate(). Name kept for easy reference. This will at its turn use the initiate() static method of the appropriate Database class, to create and initialize an instance and get a connection.
+
