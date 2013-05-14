@@ -57,3 +57,11 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     $db = database();
     $db->db_backup_table($params);
 ```
+
+**Functions for string manipulation -> Util class**, corresponding static methods.
+* example:
+```
+    $smcFunc['htmltrim']($params);
+    // becomes
+    Util::htmltrim($params);
+```
