@@ -5,7 +5,9 @@ Come read [[About]] us.
 
 Browse and check out [[Code Documentation]].
 
-View our [[Coding Standards]].
 
-See our [[Architecture]].
+**Developer documentation**
+* [[Coding Standards]].
+* [[Architecture]].
+* [[Database layer]].
 
