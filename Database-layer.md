@@ -4,7 +4,7 @@ ElkArte implements an object oriented database layer, supporting multiple databa
 
 ### Changes from SMF:
 
-Functions previously available in $smcFunc[] array have been redesigned as methods of the database classes, to make them easier to use, improve, reimplement for other database systems, and update.
+Functions previously available in $smcFunc[] array have been redesigned as methods of the database classes, to make them easier to use, improve, and implement for other database systems.
 
 **Functions from core database layer -> Database object**, corresponding methods.
 * to retrieve a Database object, call database() function: $db = database();
