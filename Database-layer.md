@@ -48,3 +48,12 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
 * the object oriented version has the same list of parameters and behavior.
 * under the hood, the DbTable object is created for your respective system.
 * DbTable is an interface, which DbTable_MySQL (respectively DbTable_PostgreSQL, DbTable_SQLite) implement.
+
+**Functions from 'extra' extension -> moved to Database object**, corresponding methods.
+* example:
+```
+    $smcFunc['db_backup_table']($params);
+    // becomes
+    $db = database();
+    $db->db_backup_table($params);
+```
