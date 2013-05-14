@@ -57,6 +57,7 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     $db = database();
     $db->db_backup_table($params);
 ```
+* there is no longer any need to call db_extend('extra') or db_extend(), they are directly available.
 
 **Functions for string manipulation -> Util class**, corresponding static methods.
 * example:
