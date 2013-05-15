@@ -1,5 +1,4 @@
-== createList ==
-
+### createList
 
 The array that createList() accepts:
 
