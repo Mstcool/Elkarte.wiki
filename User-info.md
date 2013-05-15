@@ -1,6 +1,6 @@
 $user_info, 'is_activated', $_SESSION['mc'] - mod cache - are widely used variables. For more details, please refer to the code documentation. This is a quick list that may come in handy.
 
-=='is_activated'==
+### 'is_activated'
 
 * __0__ - waiting for email activation
 * __1__ - activated
@@ -10,7 +10,8 @@ $user_info, 'is_activated', $_SESSION['mc'] - mod cache - are widely used variab
 * __5__ - pending COPPA
 +10 for banned users
 
-== $user_info['mod_cache'] and $_SESSION['mc'] ==
+### $user_info['mod_cache'] and $_SESSION['mc'] 
+
 * __time__ - the last time (timestamp) the mod_cache array has been rebuilt;
 * __id__ - the user id;
 * __gq__ - __g__roup __q__uery, contains a pre-made query for groups the user is moderator of, it can be:
