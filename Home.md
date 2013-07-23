@@ -7,7 +7,10 @@ Browse and check out [[Code Documentation]].
 
 
 **Developer documentation**
-* [[Coding Standards]].
-* [[Architecture]].
-* [[Database layer]].
-* [[MVC]].
+* [[Coding Standards]]
+* [[Architecture]]
+* [[Database layer]]
+* [[MVC]]
+
+**Customization**
+* [[Make a new theme]]
