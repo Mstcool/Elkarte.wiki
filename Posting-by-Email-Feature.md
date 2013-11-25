@@ -1,5 +1,4 @@
-## Maillist / Post by Email System
-This feature allows users of your forum to reply to the sites email notifications and have those replies post on the forum. This generates a reply key that is unique to each outbound message / recipient combination to ensure that reply posting is done securely and without risk of spoofing from other peoples accounts.
+The mailist / post by email feature allows users of your forum to reply to the sites email notifications and have those replies post on the forum. This generates a reply key that is unique to each outbound message / recipient combination to ensure that reply posting is done securely and without risk of spoofing from other peoples accounts.
 
 [Features]( #post_features )  
 [Safe Guards]( #post_safe )  
