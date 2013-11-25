@@ -5,3 +5,5 @@ For the actual code documentation, please generate the phpDoc (or find it on our
 About $[[user_info|user-info]].
 
 About [[createList]]() function.
+
+About [[template layers]].
