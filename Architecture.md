@@ -49,7 +49,7 @@ index.php
  * database work, low-level functions, utilities, related to Topics.
  * (optional) camelCasedFunctionNames()
 
-/subs/XmlArray.class
+/subs/XmlArray.class.php
  * class Xml_Array
 
 /admin/ManageAttachments.php
