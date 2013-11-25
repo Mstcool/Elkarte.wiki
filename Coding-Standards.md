@@ -1,6 +1,3 @@
-#Coding Standards
-***
-
 ##Naming Convention
 * Naming class names should be Camel_Case format.
 * Private functions and variables should start with a '_' i.e. private _foo_bar()
