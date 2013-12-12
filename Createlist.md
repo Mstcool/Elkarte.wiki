@@ -30,12 +30,12 @@ The array that createList() accepts:
 
 * __data_check__ - _optional_ (2.1 only), an associative array, the key can be _class_ or _style_, the value is a function that checks the value and return a class or a style to be used at the row (tr) level of the table.
 * __items_per_page__ - _optional_ (mandatory if get_count or base_href are present), the number of items to show in each page of the table;
-* __get_count__ - an associative array that allows find the number of elements of the list, it can contain the following parameters:
+* __get_count__ - _optional_ an associative array that allows find the number of elements of the list, it can contain the following parameters:
  * __file__ - _optional_ a file (including path) to include;
  * __function__ - __mandatory__, the function that counts the elements and return the value;
  * __params__ - _optional_, an array of parameters that will be passed to the function;
 * __base_href__ - _optional_ (mandatory if items_per_page is present), the href to be user to construct the page index;
-* __get_items__ - _optional_, an associative array that allows find the values of elements of the list, it can contain the following parameters:
+* __get_items__ - __mandatory__, an associative array that allows find the values of elements of the list, it can contain the following parameters:
  * __file__ - _optional_ a file (including path) to include;
  * __function__ - __mandatory__, the function that returns the values of the elements;
  * __params__ - _optional_, an array of parameters that will be passed to the function;
