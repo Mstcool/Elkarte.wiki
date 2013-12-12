@@ -4,25 +4,25 @@ The array that createList() accepts:
 
 * __id__ - __mandatory__, an id to identify the list
 * __columns__ - __mandatory__, an associative array of columns, the key of each column must be unique (of course) the value is an array of values:
- * __sort__ - _optional_, an associative array that holds the rules to sort the column, it can contain:
-  * __default__ - __mandatory__, the default sorting rule;
-  * __reverse__ - __mandatory__, the reverse sorting rule;
- * __header__ - __mandatory__, an associative array describing the header of the column, it can contain the following indexes:
-  * __eval__ - _optional_ (alternative to value), php code that will be passed to the php function eval;
-  * __value__ - _optional_ (alternative to eval), a value (usually a string) that will be displayed as column header;
-  * __class__ - _optional_, a css class to use for the header of the column;
-  * __style__ - _optional_, a css style to use for the header of the column;
-  * __colspan__ - _optional_, a number that will be used for the colspan attribute of the header;
- * __data__ - __mandatory__, an associative array that holds the information to display the information, it can contain:
-  * __db__ - _optional_ (alternative to db_htmlsafe, sprintf, function, eval, value), the easiest way, a value straight from the database;
-  * __db_htmlsafe__ - _optional_ (alternative to db, sprintf, function, eval, value), similar to db, but make the value HTML safe;
-  * __sprintf__' - _optional_ (alternative to db, db_htmlsafe, function, eval, value), uses vsprintf to prepare the value, it must be in the form of an associative array containing:
-    * __params__ - __mandatory__, pairs of values: the key holds the string to be used as parameter of vsprintf and the value is a boolean that defines if the key must be html safe or not.
-    * __format__ - __mandatory__, the format of the string (the first parameter of vsprintf).
-  * __function__ - _optional_ (alternative to db, db_htmlsafe, sprintf, eval, value), a php function that returns the value that should be displayed;
-  * __eval__ - _optional_ (alternative to db, db_htmlsafe, sprintf, function, value), code that is passed to the php eval function;
-  * __value__ - _optional_ (alternative to db, db_htmlsafe, sprintf, function, eval), a literal value;
-  * if none from db, db_htmlsafe, sprintf, function, eval, value is present an empty string will be displayed;
+  * __sort__ - _optional_, an associative array that holds the rules to sort the column, it can contain:
+    * __default__ - __mandatory__, the default sorting rule;
+    * __reverse__ - __mandatory__, the reverse sorting rule;
+  * __header__ - __mandatory__, an associative array describing the header of the column, it can contain the following indexes:
+    * __eval__ - _optional_ (alternative to value), php code that will be passed to the php function eval;
+    * __value__ - _optional_ (alternative to eval), a value (usually a string) that will be displayed as column header;
+    * __class__ - _optional_, a css class to use for the header of the column;
+    * __style__ - _optional_, a css style to use for the header of the column;
+    * __colspan__ - _optional_, a number that will be used for the colspan attribute of the header; 
+  * __data__ - __mandatory__, an associative array that holds the information to display the information, it can contain:
+    * __db__ - _optional_ (alternative to db_htmlsafe, sprintf, function, eval, value), the easiest way, a value straight from the database;
+    * __db_htmlsafe__ - _optional_ (alternative to db, sprintf, function, eval, value), similar to db, but make the value HTML safe;
+    * __sprintf__' - _optional_ (alternative to db, db_htmlsafe, function, eval, value), uses vsprintf to prepare the value, it must be in the form of an associative array containing:
+      * __params__ - __mandatory__, pairs of values: the key holds the string to be used as parameter of vsprintf and the value is a boolean that defines if the key must be html safe or not.
+      * __format__ - __mandatory__, the format of the string (the first parameter of vsprintf).
+    * __function__ - _optional_ (alternative to db, db_htmlsafe, sprintf, eval, value), a php function that returns the value that should be displayed;
+    * __eval__ - _optional_ (alternative to db, db_htmlsafe, sprintf, function, value), code that is passed to the php eval function;
+    * __value__ - _optional_ (alternative to db, db_htmlsafe, sprintf, function, eval), a literal value;
+    * if none from db, db_htmlsafe, sprintf, function, eval, value is present an empty string will be displayed;
   * __comma_format__ - _optional_, boolean if true the value is passed to the function comma_format;
   * __timeformat__ - _optional_, boolean if true the value is passed to the function timeformat;
   * __class__ - _optional_, a css class to use for the column;
