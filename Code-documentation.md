@@ -7,3 +7,7 @@ About $[[user_info|user-info]].
 About [[createList]]() function.
 
 About [[template layers]].
+
+About [[is_activated]] values.
+
+About [[mod_cache]] values.
