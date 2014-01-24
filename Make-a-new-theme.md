@@ -6,7 +6,8 @@ You can customize the look and feel of the forum by themes. The following steps 
 You can also copy manually the default theme, /themes/default, to a new theme. You will then need to install it: choose 'install from a directory on the server' to install your theme.
 
 2. Start customizing your theme.<br>
-You can change the css files in NewTheme/css directory. ElkArte default theme has three color variants: basic, light and dark. Most of the css goes into index.css, and all variants use the css defined here. index_light.css is the light variant, the default look and feel of ElkArte. index_basic.css contains a basic color variant which we recommend to start with: it has all the elements, styled simply, so you can change them on place and add tweaks to.
+You can change the css files in NewTheme/css directory. ElkArte default theme has two color variants: Light and "Be social". All the *structural* (i.e. the css that defines the position of the elements on the page) css goes into index.css, and all variants use the css defined here. The css in the variants define the color schemes and the *bells and whistles* (borders, background images, gradients, etc.).
+index_light.css is the light variant, the default look and feel of ElkArte. index_besocial.css contains a basic color variant which we recommend to start with: it has all the elements, styled simply, so you can change them on place and add tweaks to.
 
 3. Customize templates.<br>
 You can change the markup, the sections displayed, by changing the templates files in themes/NewTheme/*.template.php. You can insert code in layers, which are loaded and inserted by ElkArte core in the positions specified by the layer name.
