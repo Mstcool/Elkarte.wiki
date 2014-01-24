@@ -14,3 +14,4 @@ Browse and check out [[Code Documentation]].
 
 **Customization**
 * [[Make a new theme]]
+* [[Hooks]]
