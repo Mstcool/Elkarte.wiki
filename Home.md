@@ -11,6 +11,7 @@ Browse and check out [[Code Documentation]].
 * [[Architecture]]
 * [[Database layer]]
 * [[MVC]]
+* [[Preparing a release]]
 
 **Customization**
 * [[Make a new theme]]
