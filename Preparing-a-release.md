@@ -4,15 +4,37 @@ Few days before the release [start a draft](https://github.com/elkarte/Elkarte/r
 In order to have a formatted result in the news section of the admin panel, remember to use html in the text of the release announcement.<br />
 Each release has at least two attachments: a zip and a tar.gz version of the install package.
 
-Packages creation check list:
- * Do a fresh clone of the repository
- * From the install directory, move the following files to the base directory:
+This file is intended to be used as a template for the preparation of any release.
+
+## Before the release
+- [ ] Do a fresh clone of the repository
+- [ ] generate detailed-version.js:
+   * run ```generate_detailed-version.php``` from the root directory
+   * move the newly generated ```detailed-version.js``` out of the package directory
+   * delete ```generate_detailed-version.php```
+- [ ] commit detailed-version.js to gh-pages:
+   * run ```generate_detailed-version.php``` from the root directory
+   * move the newly generated ```detailed-version.js``` out of the package directory
+   * delete ```generate_detailed-version.php```
+   * checkout the gh-pages branch (fetch the repository if necessary)
+   * create a new branch
+   * replace the file ```detailed-version.js``` with the one just generated
+   * commit the changes
+   * push online and send a PR to the ElkArte repository
+- [ ] Write a draft of the release announcement. It should consist of:
+   * a general description of the release
+   * a *release notes* document including the major changes since the previous version (for development versions like alpha, beta and RC is the previous dev version, for final versions is the previous stable version8
+   * a *known issues* document listing the major issues affecting the release (i.e. bugs not critical enough to be blocker, but potentially annoying)
+
+## Packages creation check list:
+- [ ] Do a fresh clone of the repository
+- [ ] From the install directory, move the following files to the base directory:
    * Settings.php
    * Settings_bak.php
    * install.php
    * install_1-0_mysql.sql
    * install_1-0_postgresql.sql
- * remove the following files and directories:
+- [ ] remove the following files and directories:
    * .git
    * .gitattributes
    * .gitignore
@@ -24,4 +46,4 @@ Packages creation check list:
    * docs
    * install
    * tests
- * create a package with the remaining files
+- [ ] create a package with the remaining files
