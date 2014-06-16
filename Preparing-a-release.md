@@ -47,3 +47,9 @@ This file is intended to be used as a template for the preparation of any releas
    * install
    * tests
 - [ ] create a package with the remaining files
+
+## Complete the release
+- [ ] Merge the pull request for the detailed-version.js update
+- [ ] Create a new release at github using the announcement previously drafted, and attach the packed files
+- [ ] ...
+- [ ] Profit!!!
