@@ -32,6 +32,7 @@ This file is intended to be used as a template for the preparation of any releas
    * Settings.php
    * Settings_bak.php
    * install.php
+   * db_last_error.php
    * install_1-0_mysql.sql
    * install_1-0_postgresql.sql
 - [ ] remove the following files and directories:
@@ -42,6 +43,7 @@ This file is intended to be used as a template for the preparation of any releas
    * .travis.yml
    * CONTRIBUTING.md
    * DCO.txt
+   * phpdoc.yml
    * README.md
    * docs
    * install
