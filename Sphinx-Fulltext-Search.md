@@ -37,7 +37,7 @@ As an example, to create your initial indexes on Ubuntu, you would enter the fol
 *   /usr/bin/indexer --config /etc/sphinxsearch/sphinx.conf --rotate elkarte_base_index
 *   /usr/bin/indexer --config /etc/sphinxsearch/sphinx.conf --rotate elkarte_delta_index
 
-## Add cron jobs to keep the indexes up to date
+## Add cron jobs
 In order to keep Sphinx up to date, you must use a cron job to update the indexes, otherwise new or deleted content will not be reflected in the search results
 *   Run the full index once a day at 3am
     *   0 3 * * * /usr/bin/indexer --config /etc/sphinxsearch/sphinx.conf --rotate elkarte_base_index
