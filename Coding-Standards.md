@@ -5,6 +5,18 @@
 * The name of the variable or function should describe what it is or does. i.e. $message_settings not $mset
 * The name of the function or method should signify what the object is being used for, not where it is to be used, $action_save
 
+####Autoloading (starting with 1.1)
+* Class name Camel_Case => Corresponding file name CamelCase.class.php
+* Class name Camel_Controller => Corresponding file name Camel.controller.php
+* Class name Camel_Search => Corresponding file name SearchAPI-Camel.class.php
+* Class name Camel_Display => Corresponding file name Subscriptions-Came.class.php
+* Class name Camel_Payment => Corresponding file name Subscriptions-Came.class.php
+
+Few cases are not yet implemented:
+* Class name Verification_Controls_Classname
+* Class name Database_Classname
+* Class name DbSearch_Classname
+
 ###General
 * Use the Allman indentation style.
 * Use tabs to indent code, not spaces.
