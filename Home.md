@@ -3,7 +3,7 @@ Welcome to the ElkArte wiki!
 
 Come read [[About]] us.
 
-Browse and check out [[Code Documentation]].
+Browse and check out [Code Documentation](http://elkarte.github.io/Doc/) and some [[in-depth analysis|Code Documentation]] of functions and variables.
 
 
 **Developer documentation**
