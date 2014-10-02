@@ -5,7 +5,6 @@ Come read [[About]] us.
 
 Browse and check out [Code Documentation](http://elkarte.github.io/Doc/) and some [[in-depth analysis|Code Documentation]] of functions and variables.
 
-
 **Developer documentation**
 * [[Coding Standards]]
 * [[Architecture]]
@@ -16,3 +15,6 @@ Browse and check out [Code Documentation](http://elkarte.github.io/Doc/) and som
 **Customization**
 * [[Make a new theme]]
 * [[Create an Addon]]
+
+**Release history**
+* [[Release history 1.0]]
