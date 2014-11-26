@@ -1,5 +1,5 @@
+![](https://github.com/elkarte/Elkarte/blob/development/themes/default/images/logo.png)
 Welcome to the ElkArte wiki!
-
 
 Come read [[About]] us.
 
