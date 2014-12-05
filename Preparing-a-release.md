@@ -12,6 +12,10 @@ This file is intended to be used as a template for the preparation of any releas
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
+- [ ] Verify all the files changed during the preparation of the patch have the correct version number. The following git command can be used to have a list of all the files changed between two branched.
+```
+git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE '^[0-9a-f]{40} ' | sort | uniq
+```
 - [ ] commit detailed-version.js to gh-pages:
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
