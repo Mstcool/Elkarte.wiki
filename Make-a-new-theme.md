@@ -15,4 +15,8 @@ You can change the markup, the sections displayed, by changing the templates fil
 4. Customize images.<br>
 Images are in themes/NewThemes/images. You can change them to suit. Make sure you keep the file extensions (unless you want to adapt the code to different image file types).
 
+5. Credit yourself.<br>
+Credits can be added to the *package-info.xml* with the credits tag, like so: <br>
+`<credits url="www.example.com" license="BSD 3" copyright="Example Copyright">Example Copyright</credits>`
+
 _This page is a stub. Please help improving it._
