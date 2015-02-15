@@ -9,7 +9,7 @@ ElkArte may be a new project but comes from a long family history in the forum w
 ElkArte is written by many former contributors and core developers of the SMF platform.
 
 ## Where to?
-ElkArte is a sucessor fork to SMF and aims to modernise the code, implement new features and make forums more relevant in a time of unprecedented social interaction.
+ElkArte is a successor fork to SMF and aims to modernize the code, implement new features and make forums more relevant in a time of unprecedented social interaction.
 
 Our roadmaps will be available very soon.
 

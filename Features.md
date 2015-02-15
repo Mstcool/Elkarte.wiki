@@ -10,6 +10,6 @@
 * Theme system and default theme friendly as base for custom theming.
 
 ## Open formats support
-* ElkArte provides web feeds in RSS, RSS2, Atom, webslices, and RDF formats.
+* ElkArte provides web feeds in RSS, RSS2, Atom, Webslices, and RDF formats.
 * To subscribe to a feed, you can use your browser's built-in support. Alternatively,
 point your news reader or application to an URL of the form http://forum_url/index.php?action=.xml;type=rss.

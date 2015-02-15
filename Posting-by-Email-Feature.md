@@ -11,44 +11,44 @@ The mailist / post by email feature allows users of your forum to reply to the s
 <a name="post_features"/>
 ## Features
 Using **email** your users will be able to:
-*   Start new topics
-*   Reply to topics / messages
-*   Reply to Personal Messages
-*   Send attachments
-*   Subscribe to boards and get the full text of the posts on that board
-*   Get an Improved Daily Digest format
-*   Automatically adds member signatures to outbound messages
-*   Updates the users time online and who's online status when they post by email
-*   Formats messages received so they don't look like folded email messages (within some limitations)
-*   Attempts to properly quote inbound email messages (also within some limitations)
-*   Uses markdown style language for both inbound and outbound messages
+* Start new topics
+* Reply to topics / messages
+* Reply to Personal Messages
+* Send attachments
+* Subscribe to boards and get the full text of the posts on that board
+* Get an Improved Daily Digest format
+* Automatically adds member signatures to outbound messages
+* Updates the users time online and who's online status when they post by email
+* Formats messages received so they don't look like folded email messages (within some limitations)
+* Attempts to properly quote inbound email messages (also within some limitations)
+* Uses markdown style language for both inbound and outbound messages
 
 Note: The proper formatting of email is a difficult area for a wide variety of reasons. The primary problems are around the vast number of email client programs and how they format, or don't, sent email. Additional complications arise from mixed encoding within the message, caused by cut and paste, as well as improperly configured email routers. Emails, in general, get folded at 78-80 characters, a throw back to when users sat in front of a green terminal that was 80 characters wide. Un-folding that email to its original intended form is problematic, the program does what it can to make it look nice.
 
 <a name="post_safe"/>
 ## Safe Guards
-*   Emails are sent with a key to prevent email spoofing which will help keep this secure. Received emails must have a key and that key must have been sent to that user
-*   Respects user moderation settings and board access / posting settings
-*   Check messages headers for spam filter tags
-*   Keys are only active for a single reply
-*   Keys can have a defined expiration time limit, after xx days the key will automatically be removed from the database
-*   New topic emails are less secure and should be enabled with caution
+* Emails are sent with a key to prevent email spoofing which will help keep this secure. Received emails must have a key and that key must have been sent to that user
+* Respects user moderation settings and board access / posting settings
+* Check messages headers for spam filter tags
+* Keys are only active for a single reply
+* Keys can have a defined expiration time limit, after xx days the key will automatically be removed from the database
+* New topic emails are less secure and should be enabled with caution
 
 <a name="post_admin"/>
 ## Admin Controls
-*   All Emails which fail to post are logged, the admin, and moderators with privileges, can see the log where they can approve (if possible), delete, view or send a bounce message back to the user
-*   Interface to add in parsers to define original message clip points (to remove the original message that is often sent in the reply)
-*   Interface to add in filters to define strings that should be removed e.g. sent from my xyz phone
-*   Interface to specify email address which define how the system will send email.
+* All Emails which fail to post are logged, the admin, and moderators with privileges, can see the log where they can approve (if possible), delete, view or send a bounce message back to the user
+* Interface to add in parsers to define original message clip points (to remove the original message that is often sent in the reply)
+* Interface to add in filters to define strings that should be removed e.g. sent from my xyz phone
+* Interface to specify email address which define how the system will send email.
 
 <a name="post_setup"/>
 ## Setting up the Feature
 After enabling this feature you will need to configure your server to "pipe" email replies to the emailpost.php (for replies to messages) and emailtopic.php for new topics. If your host does not allow for you to do this, see the IMAP section. Piping is the best method as it happens in real time, once a message arrives, it's processed.
 
-*   In your cPanel go into Email -> Forwarding and then make the defined Return-Path email address forward to "|/home/path/to/ElkArte/emailpost.php" without the quotes. Here the path is the path to the emailpost script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
-*   In your cPanel go into Email -> Forwarding and then make the forum's New Topic email addresses forward to "|/home/path/to/ElkArte/emailtopic.php" without quotes. Here the path is the path to the emailtopic script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
-*   IMPORTANT: emailpost.php and emailtopic.php are PHP scripts that require you to have a PHP binary (cgi/cli). On most nix systems, this binary will be found in /usr/bin/php. If your PHP binary is not in /usr/bin/php, you may need to change the first line of the scripts from #!/usr/bin/php to #!/path/to/your/php/binary
-*   Please note that you may also need to chmod the scripts "emailpost.php" and "emailtopic.php" to ensure they are executable.
+* In your cPanel go into Email -> Forwarding and then make the defined Return-Path email address forward to "|/home/path/to/ElkArte/emailpost.php" without the quotes. Here the path is the path to the emailpost script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
+* In your cPanel go into Email -> Forwarding and then make the forum's New Topic email addresses forward to "|/home/path/to/ElkArte/emailtopic.php" without quotes. Here the path is the path to the emailtopic script (Note that's a path - not a URL!) If you are not using cPanel you'll need to work with your host to set this up.
+* **IMPORTANT**: emailpost.php and emailtopic.php are PHP scripts that require you to have a PHP binary (cgi/cli). On most *nix systems, this binary will be found in /usr/bin/php. If your PHP binary is not in /usr/bin/php, you may need to change the first line of the scripts from #!/usr/bin/php to #!/path/to/your/php/binary
+* Please note that you may also need to chmod the scripts "emailpost.php" and "emailtopic.php" to ensure they are executable.
 
 <a name="post_imap"/>
 ## Setting up the Feature w/IMAP
@@ -79,9 +79,9 @@ Using the above settings, the outbound email headers will look similar to:
 | ---------- | --------------- |
 | To: <some-member@someplace.com> | Who the email will be sent to |
 | Subject: [Coffee Buzz] The Posts Subject | The Subject of the email, [site name] makes it list server like |
-| From: "poster" <noreply@coffeebuzz.com> | The poster of the message on the forum, done as the posters "display name" followed by <noreply@coffeebuzz.com> |
+| From: "poster via Coffee Buzz" <noreply@coffeebuzz.com> | The poster of the message on the forum, done as the posters "display name" followed by <noreply@coffeebuzz.com> |
 | Return-Path: <buzz@coffeebuzz.com> | Who the reply will go to when the receiver replies to a message. This must be the email address that you piped to the emailpost.php script |
-| Date: Fri, 15 Feb 2013 00:47:29 -0000 | The date of the message |
+| Date: Fri, 15 Feb 2013 00/:47/:29 -0000 | The date of the message |
 | X-Mailer: ELKARTE | The sending mail program |
 | X-Auto-Response-Suppress: All | Used to stop auto responders |
 | Auto-Submitted: auto-generated | Also used to stop auto responders |
@@ -97,6 +97,6 @@ Using the above settings, the outbound email headers will look similar to:
 ## Starting New Topics
 If you enable the starting of new topic via email, you are strongly encouraged to set the **Require approval** option under the general receiving section. This will place all new topics, which pass other security checks, in to the moderation approval area of the board so they can be reviewed before final posting. Starting new topics is inherently less secure than replying to topics so caution is advised to prevent spamming.
 
-If you allow the starting of new topics via email, you need to do the above inbound steps and also set up email addresses for each board that you will allow an email to start a topic in. In the above example you have three boards Espresso, Latte and Cappuccino and three email addresses <espresso@coffeebuzz.com>, <latte@coffeebuzz.com>, <cappuccino@coffeebuzz.com>. You need to go to your Cpanel and pipe those email address to the emailtopic script.
+If you allow the starting of new topics via email, you need to do the above inbound steps and also set up email addresses for each board that you will allow an email to start a topic in. In the above example you have three boards Espresso, Latte and Cappuccino and three email addresses <espresso@coffeebuzz.com>, <latte@coffeebuzz.com>, <cappuccino@coffeebuzz.com>. You need to go to your Cpanel and pipe those email address to the emailtopic.php script.
 
-Next you must set up the control lines which lets the script know where to post email for a specific address. If you have more than board in which you want to allow new topics to be started by email, you simply add a new address and board combination in the admin control panel.  In this example you have email received at <espresso@coffeebuzz.com> to the Espresso board.
+Next you must set up the control lines which lets the script know where to post email for a specific address. If you have more than board in which you want to allow new topics to be started by email, you simply add a new address and board combination in the admin control panel.  In this example you have email received at <cappuccino@coffeebuzz.com> to the Cappuccino board.

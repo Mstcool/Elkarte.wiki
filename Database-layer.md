@@ -29,14 +29,14 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     $db_search = db_search();
     $db_search->search_query($params);
 ```
-* you no longer need to call db_extend('search'), only directly db_search().
-* 'support_ignore' has moved to Database object. So you'll find it as $db->support_ignore(), where $db is returned by database().
-* the object oriented version has the same list of parameters and behavior.
-* under the hood, the DbSearch object is created for your respective system.
+* You no longer need to call `db_extend('search')`, only directly db_search().
+* 'support_ignore' has moved to Database object. So you'll find it as `$db->support_ignore()`, where $db is returned by database().
+* The object oriented version has the same list of parameters and behavior.
+* Under the hood, the DbSearch object is created for your respective system.
 * DbSearch is an interface, which DbSearch_MySQL (respectively DbSearch_PostgreSQL, DbSearch_SQLite) implement.
 
 **Functions from 'packages' extension -> DbTable object**, corresponding methods.
-* to retrieve a DbTable object, call db_table() function: $db_table = db_table();
+* To retrieve a DbTable object, call db_table() function: $db_table = db_table();
 * example:
 ```
     $smcFunc['db_list_columns']($params);
@@ -44,9 +44,9 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     $db_table = db_table();
     $db_table->db_list_columns($params);
 ```
-* you no longer need to call db_extend('packages'), only directly db_table().
-* the object oriented version has the same list of parameters and behavior.
-* under the hood, the DbTable object is created for your respective system.
+* You no longer need to call db_extend('packages'), only directly db_table().
+* The object oriented version has the same list of parameters and behavior.
+* Under the hood, the DbTable object is created for your respective system.
 * DbTable is an interface, which DbTable_MySQL (respectively DbTable_PostgreSQL, DbTable_SQLite) implement.
 
 **Functions from 'extra' extension -> moved to Database object**, corresponding methods.
@@ -57,7 +57,7 @@ Functions previously available in $smcFunc[] array have been redesigned as metho
     $db = database();
     $db->db_backup_table($params);
 ```
-* there is no longer any need to call db_extend('extra') or db_extend(), they are directly available.
+* There is no longer any need to call db_extend('extra') or db_extend(), they are directly available.
 
 **Functions for string manipulation -> Util class**, corresponding static methods.
 * example:
