@@ -13,5 +13,5 @@ Creating a Membergroup can be done under a minute. Follow the steps below in ord
 
 ***
 
-### ### Group Type's and Their Definitions
+### Group Type's and Their Definitions
 
