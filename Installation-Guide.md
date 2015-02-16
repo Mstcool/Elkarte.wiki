@@ -10,7 +10,13 @@ Things required to install ElkArte onto your website:
 * Web Host 
 
 
+***
 
 
+Once you have all the required items, follow the following steps:
 
-Page isn't finished yet. Will be completed soon. 
+1. Download the Elkarte files files**
+2. Once down, open up your web host and find your FTP access
+3. Open up your FTP and fill in the details (tutorials can be found on Google)
+4. Once connected, find the Elkarte files from your computer and upload them to the site's file manager (tutorials can be found on Google)
+
