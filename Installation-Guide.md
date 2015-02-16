@@ -20,3 +20,8 @@ Once you have all the required items, follow the following steps:
 3. Open up your FTP and fill in the details (tutorials can be found on Google)
 4. Once connected, find the Elkarte files from your computer and upload them to the site's file manager (tutorials can be found on Google)
 
+
+Page is yet to be finished.
+
+**Find download link
+
