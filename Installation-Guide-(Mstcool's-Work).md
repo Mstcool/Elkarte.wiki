@@ -22,6 +22,8 @@ Once you have all the required items, follow the following steps:
 
 ***
 
+Once you have completed all the steps above, follow the steps below:
+
 5. Once all files have been uploaded, head over to your forum on a browser and you will see an installation page. Click Next and you will see a page asking for your database information 
 6. Make a database tthrough your Web host (tutorials found on Google) and fill in the fields
 7. Click next and it will take you to a page where you can choose the name and link for your forum
