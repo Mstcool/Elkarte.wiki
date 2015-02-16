@@ -19,9 +19,15 @@ Once you have all the required items, follow the following steps:
 2. Once down, open up your web host and find your FTP access
 3. Open up your FTP and fill in the details (tutorials can be found on Google)
 4. Once connected, find the Elkarte files from your computer and upload them to the site's file manager (tutorials can be found on Google)
+5. Once all files have been uploaded, head over to your forum on a browser and you will see an installation page. Click Next and you will see a page asking for your database information 
+6. Make a database tthrough your Web host (tutorials found on Google) and fill in the fields
+7. Click next and it will take you to a page where you can choose the name and link for your forum
+8. Once done, click next and you should be taken to a page where yo make an admin account
+9. Finally, oonce at is done, click next and it'l tell you that it has created some rows and tables
+10. Voila! There you have it! Your own forum! 
 
 
-Page is yet to be finished.
+Please note: Page still has to be improved. 
 
 **Find download link
 
