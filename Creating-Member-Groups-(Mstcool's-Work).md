@@ -1,9 +1,13 @@
+### What Is A Member Group And What Is It Used For?
+
 Having different Member Groups can be very useful. It can be used in order to give people specific permissions, it can also be used to differentiate between people and their positions on the forum. 
 
 
 ***
 
-Creating a Membergroup can be done under a minute. Follow the steps below in order to create a Member Group:
+### Creating A Member Group
+
+Creating a Member Group can be done under a minute. Follow the steps below in order to create a Member Group:
 
 1. Go to the Admin Panel
 2. Hover over "Members" and click on "Member Groups
