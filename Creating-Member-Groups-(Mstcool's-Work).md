@@ -17,5 +17,12 @@ Creating a Member Group can be done under a minute. Follow the steps below in or
 
 ***
 
-### Group Type's and Their Definitions
+### Group Type's and Their Purpose
 
+| Group Types           | Purpose        | 
+|-----------------------|---------------------------|
+| Private| Information Coming Soon | 
+| Protected| [[Community|User-Home]]   | 
+| Requestable |
+| Free |
+| Post Based | 
