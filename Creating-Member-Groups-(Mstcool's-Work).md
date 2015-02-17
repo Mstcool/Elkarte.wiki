@@ -22,7 +22,7 @@ Creating a Member Group can be done under a minute. Follow the steps below in or
 | Group Types           | Purpose        | 
 |-----------------------|---------------------------|
 | Private| Information Coming Soon | 
-| Protected| [[Community|User-Home]]   | 
+| Protected|    | 
 | Requestable |
 | Free |
 | Post Based | 
