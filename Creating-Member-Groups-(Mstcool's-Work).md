@@ -21,8 +21,11 @@ Creating a Member Group can be done under a minute. Follow the steps below in or
 
 | Group Types           | Purpose        | 
 |-----------------------|---------------------------|
-| Private| Information Coming Soon | 
-| Protected|    | 
-| Requestable |
-| Free |
-| Post Based | 
+|* Private| Membership must be assigned; This type lets any staff have the ability to assign members to the group | 
+| Protected| Only administrators can manage and assign; This type lets only administrators have the ability to add/remove a member from a group (e.g Only admins can add/remove people from the Moderators group)   | 
+| Requestable | User may request membership; If a user wants to join this group, they may request a membership by providing reasons as to why they would want to join |
+| Free | User may leave and join group at will |
+| *Post Based | Membership based on post count; |
+
+
+*Need to be fixed.
