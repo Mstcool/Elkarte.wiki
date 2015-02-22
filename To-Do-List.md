@@ -1,19 +1,19 @@
-| Things To Add           | People Working On These Docs (State each name, separated by comma)        | Doc Work In Progress | Doc Not Started | Doc Completed | Link To Document |
+| Things To Add           | Names of Doc Writers         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
-| Administration  | Name(s) Stated Here |  |
-| Update & Upgrade | Name(s) Stated Here |  |
-| Migration | Name(s) Stated Here |  |
-| Server Settings | Name(s) Stated Here |  |
-| Forum Settings | Name(s) Stated Here |  |
-| Permissions | Name(s) Stated Here |  |
-| Customization | Name(s) Stated Here |  |
-| Installation of Addons | Name(s) Stated Here |  |
-| Installation of Themes | Name(s) Stated Here |  |
-| Coding | Name(s) Stated Here |  |
-| Coding Addons | Name(s) Stated Here |  |
-| Coding Themes | Name(s) Stated Here |  |
-| Languages | Name(s) Stated Here |  |
-| Translation | Name(s) Stated Here |  |
-| Glossary | Name(s) Stated Here |  |
-| Installation | Name(s) Stated Here |  |
-| Member Groups | Name(s) Stated Here |  |
+| Administration  | Name(s) Here | ✓ |   |   |   |
+| Update & Upgrade | Name(s) Here | ✓ |   |   |   |
+| Migration | Name(s) Here | ✓ |   |   |   |
+| Server Settings | Name(s) Here  | ✓ |   |   |   |
+| Forum Settings | Name(s) Here  | ✓ |   |   |   |
+| Permissions | Name(s) Here  | ✓ |   |   |   |
+| Customization | Name(s) Here  | ✓ |   |   |   |
+| Installation of Addons | Name(s) Here  | ✓ |   |   |   |
+| Installation of Themes | Name(s) Here  | ✓ |   |   |   |
+| Coding | Name(s) Here  | ✓ |   |   |   |
+| Coding Addons | Name(s) Here  | ✓ |   |   |   |
+| Coding Themes | Name(s) Here  | ✓ |   |   |   |
+| Languages | Name(s) Here  | ✓ |   |   |   |
+| Translation | Name(s) Here  | ✓ |   |   |   |
+| Glossary | Name(s) Here  | ✓ |   |   |   |
+| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+| Member Groups | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Member-Groups  |
